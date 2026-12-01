@@ -162,9 +162,9 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 <nav class="st-nav" data-studio="nav">
   <div class="st-nav-in">
     <a class="st-nav-a" href="index.html">홈</a>
-    <a class="st-nav-a is-on" href="about.html">활동 기록하기</a>
-    <a class="st-nav-a" href="about2.html">차곡 차곡 쌓인 나의 기록</a>
-    <a class="st-nav-a" href="about3.html">MY GROWTH</a>
+    <a class="st-nav-a is-on" href="about.html">활동 기록</a>
+    <a class="st-nav-a" href="about2.html">기록 목록</a>
+    <a class="st-nav-a" href="about3.html">나의 성장 과정</a>
   </div>
 </nav>
 
@@ -172,9 +172,18 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
   <h1 class="st-h">활동 기록하기</h1>
   <form class="st-sec st-dform" data-st="dform" data-tab="내 데이터" data-api="https://script.google.com/macros/s/AKfycbwqwRQGpnlHBgRdVPJlw4vUac0WZRxZbQN4Pgqzp7XIJi0AoXo22_NH1qgJHHzI67wd/exec">
     
-    <label class="st-fl"><span>학년/분야/활동명</span><input name="학년/분야/활동명" required="" type="text" maxlength="100"></label>
-    <label class="st-fl"><span>활동 내용</span><textarea name="활동 내용" required="" maxlength="500"></textarea></label>
-    <button class="st-btn st-sub" type="submit">저장하기</button>
+    <div class="st-fl" role="radiogroup" aria-label="학년" data-kind="chips">
+      <span>학년</span>
+      <div class="st-rg">
+        <label><input type="radio" name="학년" value="선택 1" required=""><span>1학년</span></label>
+        <label><input type="radio" name="학년" value="선택 2" required=""><span>2학년</span></label>
+        <label><input type="radio" name="학년" value="선택3" required=""><span>3학년</span></label>
+      </div>
+    </div>
+    <label class="st-fl"><span>분야</span><input name="분야" required="" type="text" maxlength="100"></label>
+    
+    <label class="st-fl"><span>활동명</span><input name="활동명" type="text" maxlength="100"></label>
+    <label class="st-fl"><span>활동 내용</span><textarea name="활동 내용" maxlength="500"></textarea></label><button class="st-btn st-sub" type="submit">저장하기</button>
     <p class="st-fmsg" aria-live="polite"></p>
   </form>
   
